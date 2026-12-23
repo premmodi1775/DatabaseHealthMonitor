@@ -1,0 +1,20 @@
+==================================================
+       DATABASE HEALTH MONITOR REPORT
+==================================================
+Generated On: 2026-12-23 21:31:52
+
+1. DUPLICATE RECORDS
+Duplicate Email: rahul@gmail.com
+Number of Records: 2
+
+2. DATABASE INTEGRITY
+Broken Order ID: 103
+Missing Customer ID: 999
+
+3. SLOW QUERY CHECK
+Query Execution Time: 0.000434 seconds
+Query execution is within threshold.
+
+4. FINAL DATABASE STATUS
+STATUS: ISSUES FOUND
+==================================================
